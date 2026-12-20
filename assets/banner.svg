@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
-  <title id="t">Ben O'Reilly: Applied AI, automation, developer tooling</title>
+  <title id="t">Ben O'Reilly: AI Engineer, Growth Engineer</title>
   <rect width="1200" height="300" fill="#050505"/>
   <rect x="80" y="96" width="48" height="3" fill="#6fe3f5"/>
   <text x="80" y="82" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#6fe3f5">PROFILE</text>
   <text x="80" y="170" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="64" font-weight="700" letter-spacing="2" fill="#f5f7fa">BEN O'REILLY</text>
-  <text x="80" y="220" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22" fill="#f5f7fa">Applied AI · automation · developer tooling</text>
+  <text x="80" y="220" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22" fill="#f5f7fa">AI Engineer · Growth Engineer</text>
+  <text x="80" y="254" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="18" fill="#9aa4b2">Custom-built workflows and AI agents for open-source CRMs</text>
 </svg>

@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Ben O'Reilly: Applied AI, automation, developer tooling" width="100%">
+<img src="./assets/banner.svg" alt="Ben O'Reilly: AI Engineer, Growth Engineer" width="100%">
 
 </div>
 
 ```text
 NAME      Ben O'Reilly
-FOCUS     Applied AI · automation · developer tooling
-STACK     n8n · Python · TypeScript · Docker · MQTT
+FOCUS     AI agents, automation, self-hosted business systems
+STACK     n8n · Twenty · Odoo · Python (FastAPI) · TypeScript (Next.js) · PostgreSQL · Docker · Tailscale · MQTT
 LOCATION  Australia
 ```
 
@@ -24,4 +24,4 @@ Live vehicle telemetry HUD over MQTT. One-command demo, no hardware needed.
 
 ### `// signal`
 
-[email](mailto:YOUR-EMAIL-HERE)
+[email](mailto:benoreilly.sa@gmail.com)
