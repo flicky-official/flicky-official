@@ -24,4 +24,6 @@ Live vehicle telemetry HUD over MQTT. One-command demo, no hardware needed.
 
 ### `// signal`
 
+Open to remote AI engineering and automation roles.
+
 [email](mailto:benoreilly.sa@gmail.com)
