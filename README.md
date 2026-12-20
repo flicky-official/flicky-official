@@ -1,39 +1,26 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="flicky: real-time systems, applied AI, developer tooling" width="100%">
-
-<br>
-
-![C++](https://img.shields.io/badge/-C%2B%2B-0a0a0a?style=flat-square&logo=cplusplus&logoColor=00ff9c)
-![Python](https://img.shields.io/badge/-Python-0a0a0a?style=flat-square&logo=python&logoColor=00ff9c)
-![TypeScript](https://img.shields.io/badge/-TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=00ff9c)
-![MQTT](https://img.shields.io/badge/-MQTT-0a0a0a?style=flat-square&logo=mqtt&logoColor=00ff9c)
-![Docker](https://img.shields.io/badge/-Docker-0a0a0a?style=flat-square&logo=docker&logoColor=00ff9c)
+<img src="./assets/banner.svg" alt="Ben O'Reilly: Applied AI, automation, developer tooling" width="100%">
 
 </div>
 
 ```text
-$ cat /etc/flicky.conf
-
-focus     = real-time systems · applied AI · developer tooling
-stack     = C++ · Python · TypeScript · MQTT · Docker
-location  = Australia (UTC+10:30)
-status    = building in stealth
+NAME      Ben O'Reilly
+FOCUS     Applied AI · automation · developer tooling
+STACK     n8n · Python · TypeScript · Docker · MQTT
+LOCATION  Australia
 ```
 
 ### `// active`
 
+**[voice-agent-tools-n8n](https://github.com/flicky-official/voice-agent-tools-n8n)**
+Reference backend for AI voice-agent tools on n8n: one webhook, tool routing, an availability engine, idempotency and tested failure modes. Fake data, CI-verified.
+
+**[enquiry-to-crm-n8n](https://github.com/flicky-official/enquiry-to-crm-n8n)**
+Runnable demo: web form → n8n workflow → CRM → email alert. Fake data only.
+
 **[realtime-telemetry-platform](https://github.com/flicky-official/realtime-telemetry-platform)**
-Hardware → MQTT → live HUD. Runs with one command, no hardware needed.
-
-### `// roadmap`
-
-```text
-[x] simulator → broker → browser HUD
-[ ] C++ telemetry daemon
-[ ] MQTT 5 · PostgreSQL · Flutter client
-[ ] voice-driven dev loop for agentic coding
-```
+Live vehicle telemetry HUD over MQTT. One-command demo, no hardware needed.
 
 ### `// signal`
 
